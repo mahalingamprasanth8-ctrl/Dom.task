@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <h1 id="maintitle">Welcome to DOM basics</h1>
+
+    <div id="contentbox" class="info">
+        This is content box
+    </div>
+    <button onclick= "myfuction()">Click Me</button>
+
+    <script>
+        function myfuction()
+        {
+            const title= document.getElementById("maintitle");
+            title.textContent= "Clicked";
+            changestyle(title)
+            contentbox()
+        }
+        function changestyle(title)
+        { 
+            title.style.color = "blue";
+
+        }
+        function contentbox()
+        {
+            const content=document.getElementById("contentbox");
+            content.textContent="Button not working again";
+        }
+    </script>
+</body>
+</html>
